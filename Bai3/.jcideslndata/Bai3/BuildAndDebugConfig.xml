@@ -1,0 +1,10 @@
+<JavaCardConfiguration name="Bai3">
+    <Config activeconfig="Debug">
+        <ConfigItem name="Debug" chipPack="JAVACOS">
+            <InstallConfig>
+                <PKG project_name="Bai3" pkg_name="bai3" aid="45 4D 50 43 41 52 44 30" major="1" minor="0" />
+            </InstallConfig>
+            <ScriptConfig before_build="" after_build="" />
+        </ConfigItem>
+    </Config>
+</JavaCardConfiguration>

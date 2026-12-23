@@ -1,0 +1,11 @@
+<JavaCardSolution name="Bai5">
+    <JavaCardProjects>
+        <JavaCardProject path="Bai5.jcproj" />
+    </JavaCardProjects>
+    <Build>
+        <BuildDependon />
+    </Build>
+    <Platform>
+        <ChipPack Name="JAVACOS" />
+    </Platform>
+</JavaCardSolution>

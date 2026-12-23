@@ -1,0 +1,15 @@
+<JavaCardConfiguration name="Bai4">
+    <Config activeconfig="Debug">
+        <ConfigItem name="Debug" chipPack="JAVACOS">
+            <InstallConfig>
+                <PKG project_name="Bai4" pkg_name="bai4host" aid="45 4D 50 48 4F 53 54 34" major="1" minor="0">
+                    <APPLET aid="45 4D 50 48 4F 53 54 34 31" authority="" instanceaid="" parameter="" privileges="" index="-1001" name="HostApplet" />
+                </PKG>
+                <PKG project_name="Bai4" pkg_name="bai4client" aid="45 4D 50 43 4C 49 34 30" major="1" minor="0">
+                    <APPLET aid="45 4D 50 43 4C 49 34 30 31" authority="" instanceaid="" parameter="" privileges="" index="-1002" name="ClientApplet" />
+                </PKG>
+            </InstallConfig>
+            <ScriptConfig before_build="" after_build="" />
+        </ConfigItem>
+    </Config>
+</JavaCardConfiguration>

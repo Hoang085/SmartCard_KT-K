@@ -1,0 +1,12 @@
+<JavaCardConfiguration name="Bai1">
+    <Config activeconfig="Debug">
+        <ConfigItem name="Debug" chipPack="JAVACOS">
+            <InstallConfig>
+                <PKG project_name="Bai1" pkg_name="bai1" aid="45 4D 50 42 31 50 4B 47" major="1" minor="0">
+                    <APPLET aid="45 4D 50 42 31 41 50 50 31" authority="" instanceaid="" parameter="" privileges="" index="-1001" name="Bai1Applet" />
+                </PKG>
+            </InstallConfig>
+            <ScriptConfig before_build="" after_build="" />
+        </ConfigItem>
+    </Config>
+</JavaCardConfiguration>
